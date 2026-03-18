@@ -1,16 +1,11 @@
-const BemVindo = ({nomeUsuario, totalHabitos}) => {
-    const nomeFormatado = nomeUsuario.toUpperCase()
+const BemVindo = ({ nomeUsuario }) => {
+  const nomeFormatado = nomeUsuario.toUpperCase();
 
-    const mensagem = totalHabitos > 0
-    ? `Voce tem ${totalHabitos} Hábitos(s) cadastrado(s).`
-    : ' Nenhum habito cadastrado ainda. Que tal começar?'
-
-    return(
-        <div>
-            <h2>Olá, {nomeFormatado}!</h2>
-            <p>{mensagem}</p>
-        </div>
-    )
+  return (
+    <div>
+      <h2>Olá, {nomeFormatado}!</h2>
+    </div>
+  );
 }
 
-export default BemVindo
+export default BemVindo;

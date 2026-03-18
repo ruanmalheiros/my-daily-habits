@@ -1,8 +1,9 @@
 function Footer() {
-return ( 
+  return (
     <footer>
-        <small>Módulo 04 – Desenvolvimento Front-end com React – ITEAM</small>
+      <small>&copy; {new Date().getFullYear()} - Módulo 04 - Desenvolvimento Front-end com React - Iteam</small>
     </footer>
-    );
+  );
 }
-export default Footer
+
+export default Footer;

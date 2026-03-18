@@ -1,14 +1,10 @@
-
 function SecaoHabitos({ titulo, children }) {
- return (
-   <section>
-     <h2>{titulo}</h2>
-            <div className="lista-habitos">
-       {children}
-     </div>
-   </section>
- )
+  return (
+    <section>
+      <h2>{titulo}</h2>
+      <div className="lista-habitos">{children}</div>
+    </section>
+  );
 }
 
-
-export default SecaoHabitos
+export default SecaoHabitos;
